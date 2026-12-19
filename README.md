@@ -1,6 +1,6 @@
-# Expenses website
+# Keepsum website
 
-The public pages of the Expenses Android app (GitHub Pages): home, privacy policy, terms, and `config.json`, the
+The public pages of the Keepsum Android app (GitHub Pages): home, privacy policy, terms, and `config.json`, the
 app's remote settings. The app reads `config.json` at most every 6 hours. Nothing is sent to it.
 
 ## config.json
